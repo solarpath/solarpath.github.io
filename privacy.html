@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Solar Path</title>
+  <meta name="description" content="Privacy Policy for Solar Path mobile application and services, detailing data usage, camera and location permissions." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body style="padding-top: 100px;">
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Solar Path Home">
+      <svg class="logo-mark" viewBox="0 0 108 108" aria-hidden="true" style="width:32px; height:32px;">
+        <circle cx="54" cy="54" r="36" stroke="rgba(255,255,255,0.7)" stroke-width="3" fill="none" />
+        <circle cx="54" cy="54" r="22" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none" />
+        <line x1="54" y1="18" x2="54" y2="90" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+        <line x1="18" y1="54" x2="90" y2="54" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
+        <line x1="54" y1="84" x2="54" y2="90" stroke="#FF9800" stroke-width="4" />
+        <path d="M22 62 Q34 50 54 64 T86 60" stroke="#FF3333" stroke-width="4" fill="none" />
+        <path d="M24 70 Q54 28 84 70" stroke="#FFB300" stroke-width="5" fill="none" />
+        <circle cx="70" cy="34" r="10" fill="rgba(255, 193, 7, 0.35)" />
+        <circle cx="70" cy="34" r="6" fill="#FFD54F" />
+      </svg>
+      <span>solar path</span>
+    </a>
+
+    <nav aria-label="Main Navigation">
+      <a href="index.html#workflow">Technology</a>
+      <a href="index.html#playground">Calculator</a>
+      <a class="nav-cta" href="index.html">
+        &larr; Back to App
+      </a>
+    </nav>
+  </header>
+
+  <!-- PRIVACY POLICY CONTAINER -->
+  <main style="max-width: 900px; margin: 0 auto; padding: 40px 24px 80px;">
+    <div style="background: var(--navy-900); border: 1.5px solid var(--border); border-radius: 12px; padding: 40px;">
+      <span class="section-number">LEGAL & COMPLIANCE</span>
+      <h1 style="font-size: 32px; font-weight: 800; margin-bottom: 8px;">Privacy Policy</h1>
+      <p style="color: var(--muted); font-size: 14px; margin-bottom: 32px;">
+        Effective Date: January 1, 2026  | Publisher: <strong>nonlocation</strong>
+      </p>
+
+      <article style="display: flex; flex-direction: column; gap: 24px; color: var(--paper); line-height: 1.7; font-size: 15px;">
+        <div>
+          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">1. Overview</h2>
+          <p>
+            This Privacy Policy describes how <strong>Solar Path</strong> ("we", "us", or "our"), published by <strong>nonlocation</strong>, handles information collected through our Android application and website. We are committed to protecting user privacy and ensuring complete transparency regarding system permissions and data processing.
+          </p>
+        </div>
+
+        <div>
+          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">2. Camera Permission & Image Processing</h2>
+          <p>
+            <strong>Camera Access (<code>android.permission.CAMERA</code>):</strong> Solar Path requests access to your device's camera strictly to enable the 360° horizon site survey feature. The camera is used to capture panoramic images for 360° cylindrical stitching and computer vision horizon edge detection.
+          </p>
+          <p style="margin-top: 8px;">
+            <strong>Local Processing:</strong> All camera frames, photospheres, and horizon analysis are processed <strong>100% locally on your device</strong> using OpenCV computer vision libraries. Your photos are never transmitted to external servers, sold, or shared with third-party advertisers.
+          </p>
+        </div>
+
+        <div>
+          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">3. Location Permission & Solar Geometry</h2>
+          <p>
+            <strong>GPS Location (<code>android.permission.ACCESS_FINE_LOCATION</code>):</strong> Solar Path requests access to your precise GPS location to determine latitude and longitude coordinates.
+          </p>
+          <p style="margin-top: 8px;">
+            <strong>Usage:</strong> Location coordinates are required to calculate astronomical solar position geometry (azimuth and elevation angles) for your specific site, render seasonal sun path trajectory arcs, and fetch solar resource data from the NREL PVWatts® v8 API. Location data is stored locally in the app's internal database for your saved calculation history.
+          </p>
+        </div>
+
+        <div>
+          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">4. Local Storage & Data Retention</h2>
+          <p>
+            All saved site calculations, custom array parameters, and horizon skyline models are stored securely in a local Room database on your device. You retain full control over your data and may clear or delete saved site history at any time directly within the app.
+          </p>
+        </div>
+
+        <div>
+          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">5. Third-Party Services</h2>
+          <p>Solar Path integrates with trusted third-party services for solar modeling and mapping:</p>
+          <ul style="margin-left: 20px; margin-top: 8px;">
+            <li><strong>NREL PVWatts® API (National Renewable Energy Laboratory):</strong> Queries site-specific solar resource data to compute annual energy yield (kWh).</li>
+            <li><strong>Google Location Services / Android Geocoder:</strong> Resolves city and state names for displaying your survey site location.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">6. Children's Privacy & Safety</h2>
+          <p>
+            Our application is designed for general audiences and solar professionals. We do not knowingly collect personal information from children under 13 years of age.
+          </p>
+        </div>
+
+        <div>
+          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">7. Contact Us</h2>
+          <p>
+            If you have questions or concerns about this Privacy Policy or data practices, please contact us at:
+          </p>
+          <p style="margin-top: 8px; font-family: 'DM Mono', monospace; color: var(--orange);">
+            Publisher: nonlocation<br />
+            Email: semblancealgo@protonmail.com
+          </p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="max-width:1400px; margin:0 auto; padding:60px 5vw 40px;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:24px; width:100%;">
+      <div class="footer-intro">
+        <div style="display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;">
+          <a class="brand" href="index.html" aria-label="Solar Path Home">
+            <svg class="logo-mark" viewBox="0 0 108 108" aria-hidden="true" style="width:24px; height:24px;">
+              <circle cx="54" cy="54" r="36" stroke="rgba(255,255,255,0.7)" stroke-width="3" fill="none" />
+              <path d="M24 70 Q54 28 84 70" stroke="#FFB300" stroke-width="5" fill="none" />
+              <circle cx="70" cy="34" r="6" fill="#FFD54F" />
+            </svg>
+            <span>solar path</span>
+          </a>
+          <span style="color:var(--muted); font-size:14px; font-style:italic; line-height:1;"></span>
+        </div>
+      </div>
+
+      <div class="footer-links" style="display:flex; gap:24px; flex-wrap:wrap;">
+        <a href="index.html#workflow">Technology</a>
+        <a href="index.html#playground">Calculator</a>
+      </div>
+    </div>
+
+    <small style="width:100%; text-align:center; display:block; margin-top:32px;">
+      © 2026 Solar Path. Developed by nonlocation projects.</a>.
+    </small>
+
+    <div style="width:100%; text-align:center; margin-top:16px;">
+      <a href="privacy.html" style="color:var(--muted); font-size:13px; text-decoration:underline;">Privacy Policy</a>
+    </div>
+  </footer>
+
+</body>
+</html>
