@@ -7,21 +7,31 @@
   <meta name="description" content="Privacy Policy for Solar Path mobile application and services, detailing data usage, camera and location permissions." />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body style="padding-top: 100px;">
+<body style="padding-top: 96px;">
 
   <!-- SITE HEADER -->
   <header class="site-header">
     <a href="index.html" class="brand" aria-label="Solar Path Home">
-      <svg class="logo-mark" viewBox="0 0 108 108" aria-hidden="true" style="width:32px; height:32px;">
-        <circle cx="54" cy="54" r="36" stroke="rgba(255,255,255,0.7)" stroke-width="3" fill="none" />
-        <circle cx="54" cy="54" r="22" stroke="rgba(255,255,255,0.3)" stroke-width="2" fill="none" />
-        <line x1="54" y1="18" x2="54" y2="90" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
-        <line x1="18" y1="54" x2="90" y2="54" stroke="rgba(255,255,255,0.3)" stroke-width="2" />
-        <line x1="54" y1="84" x2="54" y2="90" stroke="#FF9800" stroke-width="4" />
-        <path d="M22 62 Q34 50 54 64 T86 60" stroke="#FF3333" stroke-width="4" fill="none" />
-        <path d="M24 70 Q54 28 84 70" stroke="#FFB300" stroke-width="5" fill="none" />
-        <circle cx="70" cy="34" r="10" fill="rgba(255, 193, 7, 0.35)" />
-        <circle cx="70" cy="34" r="6" fill="#FFD54F" />
+      <svg class="logo-mark" viewBox="0 0 108 108" stroke="none" aria-hidden="true" style="width:34px; height:34px; border-radius:8px;">
+        <defs>
+          <radialGradient id="brandSkyPriv" cx="50%" cy="18%" r="82%">
+            <stop offset="0%" stop-color="#E8F4FC" />
+            <stop offset="32%" stop-color="#84C0EA" />
+            <stop offset="68%" stop-color="#2F75BA" />
+            <stop offset="100%" stop-color="#0C2345" />
+          </radialGradient>
+          <clipPath id="brandClipPriv"><circle cx="54" cy="54" r="44" /></clipPath>
+        </defs>
+        <rect width="108" height="108" rx="22" fill="#0D1522" stroke="none" />
+        <g clip-path="url(#brandClipPriv)">
+          <circle cx="54" cy="54" r="44" fill="url(#brandSkyPriv)" stroke="none" />
+          <path d="M0 0 H108 V108 H0 Z M54 89 L32 82 L18 65 L24 62 L24 54 L30 54 L30 41 L23 36 L34 21 L54 17 L74 21 L82 36 L75 41 L82 47 L88 54 L83 66 L85 78 L72 86 Z" fill="#274B3E" fill-rule="evenodd" stroke="none" />
+          <path d="M54 89 L32 82 L18 65 L24 62 L24 54 L30 54 L30 41 L23 36 L34 21 L54 17 L74 21 L82 36 L75 41 L82 47 L88 54 L83 66 L85 78 L72 86 Z" fill="none" stroke="#BBF627" stroke-width="3.2" stroke-linejoin="round" />
+          <path d="M12 53 A62 62 0 0 1 96 53" fill="none" stroke="#F0780A" stroke-width="2.8" stroke-dasharray="4 3" />
+          <path d="M27 38 A62 62 0 0 1 81 38" fill="none" stroke="#FFD60A" stroke-width="4" stroke-linecap="round" />
+        </g>
+        <circle cx="54" cy="54" r="44" fill="none" stroke="rgba(226,232,240,0.82)" stroke-width="1.6" />
+        <rect x="74" y="5" width="29" height="11" rx="5.5" fill="#E8860C" stroke="none" />
       </svg>
       <span>solar path</span>
     </a>
@@ -37,70 +47,80 @@
 
   <!-- PRIVACY POLICY CONTAINER -->
   <main style="max-width: 900px; margin: 0 auto; padding: 40px 24px 80px;">
-    <div style="background: var(--navy-900); border: 1.5px solid var(--border); border-radius: 12px; padding: 40px;">
+    <div style="background: var(--surface-card); border: 1px solid var(--border); border-radius: 16px; padding: 40px;">
       <span class="section-number">LEGAL & COMPLIANCE</span>
-      <h1 style="font-size: 32px; font-weight: 800; margin-bottom: 8px;">Privacy Policy</h1>
-      <p style="color: var(--muted); font-size: 14px; margin-bottom: 32px;">
-        Effective Date: January 1, 2026  | Publisher: <strong>nonlocation</strong>
+      <h1 style="font-size: 32px; font-weight: 800; color: var(--text-title); margin-bottom: 8px;">Privacy Policy</h1>
+      <p style="color: var(--text-sub); font-size: 14px; margin-bottom: 32px;">
+        Effective Date: January 1, 2026 | Publisher: <strong style="color: var(--text-title);">nonlocation</strong>
       </p>
 
-      <article style="display: flex; flex-direction: column; gap: 24px; color: var(--paper); line-height: 1.7; font-size: 15px;">
+      <article style="display: flex; flex-direction: column; gap: 24px; color: var(--text-body); line-height: 1.7; font-size: 15px;">
         <div>
-          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">1. Overview</h2>
+          <h2 style="font-size: 20px; color: var(--orange-text); margin-bottom: 8px;">1. Overview</h2>
           <p>
-            This Privacy Policy describes how <strong>Solar Path</strong> ("we", "us", or "our"), published by <strong>nonlocation</strong>, handles information collected through our Android application and website. We are committed to protecting user privacy and ensuring complete transparency regarding system permissions and data processing.
+            This Privacy Policy describes how <strong>Solar Path</strong> ("we", "us", or "our"), published by <strong>nonlocation</strong>, handles information through our <strong>Android</strong> (Google Play) and <strong>iOS / iPadOS</strong> (Apple App Store) mobile applications and website. We do not require user accounts, do not run third-party ad networks, and do not track you across apps or websites.
           </p>
         </div>
 
         <div>
-          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">2. Camera Permission & Image Processing</h2>
+          <h2 style="font-size: 20px; color: var(--orange-text); margin-bottom: 8px;">2. Camera, Motion Sensors, Photos &amp; On-Device Processing</h2>
           <p>
-            <strong>Camera Access (<code>android.permission.CAMERA</code>):</strong> Solar Path requests access to your device's camera strictly to enable the 360° horizon site survey feature. The camera is used to capture panoramic images for 360° cylindrical stitching and computer vision horizon edge detection.
+            <strong>Camera Access</strong> (Android: <code>android.permission.CAMERA</code>; iOS: <code>NSCameraUsageDescription</code>): Solar Path requests camera access strictly to enable the 360° horizon site survey feature, capturing panoramic frames for cylindrical stitching and horizon obstruction detection.
           </p>
           <p style="margin-top: 8px;">
-            <strong>Local Processing:</strong> All camera frames, photospheres, and horizon analysis are processed <strong>100% locally on your device</strong> using OpenCV computer vision libraries. Your photos are never transmitted to external servers, sold, or shared with third-party advertisers.
-          </p>
-        </div>
-
-        <div>
-          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">3. Location Permission & Solar Geometry</h2>
-          <p>
-            <strong>GPS Location (<code>android.permission.ACCESS_FINE_LOCATION</code>):</strong> Solar Path requests access to your precise GPS location to determine latitude and longitude coordinates.
+            <strong>Motion &amp; Orientation Sensors</strong> (Android sensor framework; iOS: <code>NSMotionUsageDescription</code> via CoreMotion): Gyroscope, accelerometer, and magnetometer readings are used strictly in real time on-device to guide your 360° dome alignment and compass heading.
           </p>
           <p style="margin-top: 8px;">
-            <strong>Usage:</strong> Location coordinates are required to calculate astronomical solar position geometry (azimuth and elevation angles) for your specific site, render seasonal sun path trajectory arcs, and fetch solar resource data from the NREL PVWatts® v8 API. Location data is stored locally in the app's internal database for your saved calculation history.
+            <strong>Photo Library / Export Access</strong> (Android MediaStore / Share; iOS: <code>NSPhotoLibraryAddUsageDescription</code>): Used only when you explicitly choose to save or export an annotated sky-dome image or site engineering report. Solar Path never reads or scans your personal photo library.
+          </p>
+          <p style="margin-top: 8px;">
+            <strong>100% Local Processing:</strong> All camera frames, stitched photospheres, and horizon skyline analyses are processed <strong>entirely locally on your device</strong> using our on-device C++17 / OpenCV vision engine. Your photos and sensor readings are never uploaded to external servers, sold, or shared with third parties.
           </p>
         </div>
 
         <div>
-          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">4. Local Storage & Data Retention</h2>
+          <h2 style="font-size: 20px; color: var(--orange-text); margin-bottom: 8px;">3. Location Permission &amp; Solar Geometry</h2>
           <p>
-            All saved site calculations, custom array parameters, and horizon skyline models are stored securely in a local Room database on your device. You retain full control over your data and may clear or delete saved site history at any time directly within the app.
+            <strong>Location Access</strong> (Android: <code>android.permission.ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>; iOS: <code>NSLocationWhenInUseUsageDescription</code> via CoreLocation): Solar Path requests foreground ("When In Use") location access to determine site latitude and longitude coordinates. You may also enter coordinates manually or drop a map pin without granting GPS access.
+          </p>
+          <p style="margin-top: 8px;">
+            <strong>Usage:</strong> Site coordinates are used to compute astronomical solar position geometry (azimuth and elevation angles), render seasonal sun-path arcs, and request solar resource estimates from the NREL PVWatts® v8 API. Solar Path never tracks your location in the background and never uses location data for advertising.
           </p>
         </div>
 
         <div>
-          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">5. Third-Party Services</h2>
-          <p>Solar Path integrates with trusted third-party services for solar modeling and mapping:</p>
+          <h2 style="font-size: 20px; color: var(--orange-text); margin-bottom: 8px;">4. Local Storage, In-App Purchases &amp; Data Retention</h2>
+          <p>
+            All saved site calculations, custom array configurations, horizon contours, and photosphere images are stored locally in your device's private app storage (a local Room database on Android; sandboxed Application Support storage on iOS). You retain full control over your data and may delete individual reports at any time within History, or erase all stored data by uninstalling the app.
+          </p>
+          <p style="margin-top: 8px;">
+            <strong>In-App Purchases:</strong> Optional Pro unlock purchases (<code>solar_path_pro_unlock</code>) and purchase restorations are processed directly by <strong>Google Play Billing</strong> (Android) or <strong>Apple App Store / StoreKit</strong> (iOS). We never collect, access, or store your payment card or billing information.
+          </p>
+        </div>
+
+        <div>
+          <h2 style="font-size: 20px; color: var(--orange-text); margin-bottom: 8px;">5. Third-Party Services</h2>
+          <p>Solar Path integrates only with essential platform and solar-modeling services:</p>
           <ul style="margin-left: 20px; margin-top: 8px;">
-            <li><strong>NREL PVWatts® API (National Renewable Energy Laboratory):</strong> Queries site-specific solar resource data to compute annual energy yield (kWh).</li>
-            <li><strong>Google Location Services / Android Geocoder:</strong> Resolves city and state names for displaying your survey site location.</li>
+            <li><strong>NREL PVWatts® v8 API (National Renewable Energy Laboratory):</strong> Receives only site coordinates and technical array/shading parameters to compute estimated energy production (kWh). No personal identity or device tracking identifiers are transmitted.</li>
+            <li><strong>Mapping &amp; Geocoding Services:</strong> Google Location Services / Android Geocoder (on Android) and Apple CoreLocation / MapKit / CLGeocoder (on iOS) are used to display site map pins and resolve city/region names.</li>
+            <li><strong>Platform Billing:</strong> Google Play Billing (Android) and Apple StoreKit (iOS) handle optional one-time Pro unlock transactions and entitlement verification.</li>
           </ul>
         </div>
 
         <div>
-          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">6. Children's Privacy & Safety</h2>
+          <h2 style="font-size: 20px; color: var(--orange-text); margin-bottom: 8px;">6. No Tracking &amp; Children's Privacy</h2>
           <p>
-            Our application is designed for general audiences and solar professionals. We do not knowingly collect personal information from children under 13 years of age.
+            Solar Path does not use third-party advertising SDKs, behavioral analytics, or cross-app tracking identifiers (and does not request Apple's App Tracking Transparency / IDFA identifier). Our application is designed for general audiences and solar professionals, and we do not knowingly collect personal information from children under 13 years of age.
           </p>
         </div>
 
         <div>
-          <h2 style="font-size: 20px; color: var(--orange); margin-bottom: 8px;">7. Contact Us</h2>
+          <h2 style="font-size: 20px; color: var(--orange-text); margin-bottom: 8px;">7. Contact Us</h2>
           <p>
-            If you have questions or concerns about this Privacy Policy or data practices, please contact us at:
+            If you have questions or concerns about this Privacy Policy or data practices on Android or iOS, please contact us at:
           </p>
-          <p style="margin-top: 8px; font-family: 'DM Mono', monospace; color: var(--orange);">
+          <p style="margin-top: 8px; font-family: 'DM Mono', monospace; color: var(--orange-text);">
             Publisher: nonlocation<br />
             Email: semblancealgo@protonmail.com
           </p>
@@ -115,14 +135,21 @@
       <div class="footer-intro">
         <div style="display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;">
           <a class="brand" href="index.html" aria-label="Solar Path Home">
-            <svg class="logo-mark" viewBox="0 0 108 108" aria-hidden="true" style="width:24px; height:24px;">
-              <circle cx="54" cy="54" r="36" stroke="rgba(255,255,255,0.7)" stroke-width="3" fill="none" />
-              <path d="M24 70 Q54 28 84 70" stroke="#FFB300" stroke-width="5" fill="none" />
-              <circle cx="70" cy="34" r="6" fill="#FFD54F" />
+            <svg class="logo-mark" viewBox="0 0 108 108" stroke="none" aria-hidden="true" style="width:28px; height:28px; border-radius:7px;">
+              <rect width="108" height="108" rx="22" fill="#0D1522" stroke="none" />
+              <g clip-path="url(#brandClipPriv)">
+                <circle cx="54" cy="54" r="44" fill="url(#brandSkyPriv)" stroke="none" />
+                <path d="M0 0 H108 V108 H0 Z M54 89 L32 82 L18 65 L24 62 L24 54 L30 54 L30 41 L23 36 L34 21 L54 17 L74 21 L82 36 L75 41 L82 47 L88 54 L83 66 L85 78 L72 86 Z" fill="#274B3E" fill-rule="evenodd" stroke="none" />
+                <path d="M54 89 L32 82 L18 65 L24 62 L24 54 L30 54 L30 41 L23 36 L34 21 L54 17 L74 21 L82 36 L75 41 L82 47 L88 54 L83 66 L85 78 L72 86 Z" fill="none" stroke="#BBF627" stroke-width="3.2" stroke-linejoin="round" />
+                <path d="M12 53 A62 62 0 0 1 96 53" fill="none" stroke="#F0780A" stroke-width="2.8" stroke-dasharray="4 3" />
+                <path d="M27 38 A62 62 0 0 1 81 38" fill="none" stroke="#FFD60A" stroke-width="4.2" stroke-linecap="round" />
+              </g>
+              <circle cx="54" cy="54" r="44" fill="none" stroke="rgba(226,232,240,0.85)" stroke-width="1.8" />
+              <rect x="74" y="5" width="29" height="11" rx="5.5" fill="#E8860C" stroke="none" />
             </svg>
             <span>solar path</span>
           </a>
-          <span style="color:var(--muted); font-size:14px; font-style:italic; line-height:1;"></span>
+          <span style="color:var(--text-sub); font-size:14px; font-style:italic; line-height:1;"></span>
         </div>
       </div>
 
@@ -133,11 +160,11 @@
     </div>
 
     <small style="width:100%; text-align:center; display:block; margin-top:32px;">
-      © 2026 Solar Path. Developed by nonlocation projects.</a>.
+      © 2026 Solar Path. Developed by nonlocation projects.
     </small>
 
     <div style="width:100%; text-align:center; margin-top:16px;">
-      <a href="privacy.html" style="color:var(--muted); font-size:13px; text-decoration:underline;">Privacy Policy</a>
+      <a href="privacy.html" style="color:var(--text-sub); font-size:13px; text-decoration:underline;">Privacy Policy</a>
     </div>
   </footer>
 
